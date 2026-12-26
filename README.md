@@ -96,6 +96,17 @@ The Streamlit dashboard includes five main sections:
 - **Threat Detection:** Upload a compatible CSV file and generate normal/attack predictions.
 - **About Project:** Project information, objectives and credits.
 
+## 📸 Dashboard Preview
+
+### Overview
+![Overview](screenshots/overview.png)
+
+### Model Analytics
+![Model Analytics](screenshots/model_analytics.png)
+
+### Threat Detection
+![Threat Detection](screenshots/threat_detection.png)
+
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
